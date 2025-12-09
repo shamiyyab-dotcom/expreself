@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expreself</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="writeArea" contenteditable="true" data-placeholder="Write your thoughts here..."></div>
+
+<input type="text" id="titleInput" placeholder="Title (optional)">
+<input type="text" id="authorInput" placeholder="Author (optional)">
+
+<button id="publishBtn">Publish</button>
+
+<div id="posts"></div>
+<div class="post">
+    <h2>title</h2>
+    <div class="author">by author</div>
+    <p>content</p>
+    <button class="editBtn">Edit</button>
+    <button class="deleteBtn">Delete</button>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

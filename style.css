@@ -1,0 +1,139 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;  /* clean white background */
+    color: #111;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    min-height: 100vh;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+/* Writing area (no box, just text) */
+#writeArea {
+    width: 90%;
+    max-width: 700px;
+    min-height: 150px;
+    font-size: 18px;
+    padding: 10px;
+    margin-bottom: 15px;
+    outline: none;
+    border: none;
+    background: transparent;
+    color: #111;
+}
+#writeArea:empty:before {
+    content: attr(data-placeholder);
+    color: #888;
+}
+
+/* Inputs for title + author */
+#titleInput, #authorInput {
+    width: 90%;
+    max-width: 700px;
+    font-size: 16px;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Navy blue button */
+button {
+    background-color: #001f3f; /* NAVY */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 30px;
+    transition: transform 0.2s ease;
+}
+button:hover {
+    transform: scale(1.02);
+}
+
+/* Posts display */
+#posts {
+    width: 90%;
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Individual post styling */
+.post {
+    background: #f7f7f7;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.post h2 {
+    font-size: 22px;
+    margin: 0 0 5px 0;
+}
+
+.post .author {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+}
+body {
+    transition: background 0.3s, color 0.3s;
+}
+
+/* Light mode colors */
+body {
+    background: #ffffff;
+    color: #1e2a47; /* navy blue text */
+}
+
+/* Dark mode colors */
+body.dark {
+    background: #0f1115;
+    color: #dce3f7; /* soft pastel navy for text */
+}
+
+/* Inputs and textarea */
+input, #writeArea {
+    background: #ffffff;
+    color: #1e2a47;
+    border: 1px solid #d0d7e2;
+    transition: background 0.3s, color 0.3s, border 0.3s;
+}
+
+body.dark input, body.dark #writeArea {
+    background: #15181f;
+    color: #dce3f7;
+    border: 1px solid #3a3f4d;
+}
+
+/* Publish button */
+#publishBtn {
+    background: #1e2a47;
+    color: white;
+    transition: background 0.3s, color 0.3s;
+}
+
+body.dark #publishBtn {
+    background: #314c87; /* muted navy accent */
+}
+
+/* Post cards */
+.post {
+    background: #ffffff;
+    border: 1px solid #d0d7e2;
+    transition: background 0.3s, color 0.3s, border 0.3s;
+}
+
+body.dark .post {
+    background: #15181f;
+    border: 1px solid #3a3f4d;
+}
+
+
